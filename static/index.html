@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collaborative ASCII Canvas</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>⌨ Collaborative ASCII Canvas</h1>
+    <div id="status">connecting…</div>
+  </header>
+
+  <div id="toolbar">
+    <label>brush
+      <input id="brush" maxlength="1" value="#" />
+    </label>
+    <div id="palette"></div>
+    <button id="clear">Clear</button>
+    <span id="members"></span>
+  </div>
+
+  <div id="stage">
+    <pre id="canvas" tabindex="0"></pre>
+    <div id="cursors"></div>
+  </div>
+
+  <footer>
+    Click &amp; drag to paint · pick a colour · type any character as your brush ·
+    everyone sees changes live.
+  </footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
